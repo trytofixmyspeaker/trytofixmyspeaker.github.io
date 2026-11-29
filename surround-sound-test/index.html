@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Surround Sound Test: Check 5.1 and 7.1 Channels (Free)</title>
+<meta name="description" content="Free surround sound test. Play a tone on each 5.1 and 7.1 channel to check speaker placement and direction. Works in your browser, no app.">
+<meta name="keywords" content="surround sound test, 5.1 speaker test, 7.1 speaker test, surround sound channel test, test surround speakers, check 5.1 channels">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#4f46e5">
+<link rel="canonical" href="https://trytofixmyspeaker.github.io/surround-sound-test/">
+<link rel="icon" type="image/svg+xml" href="../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Surround Sound Test",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Free surround sound test that plays a tone on each 5.1 and 7.1 channel to check speaker placement and direction in your browser."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is the surround sound test free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The test is free, with no play limits and no sign up. Pick 5.1 or 7.1, pick a sound, and tap any channel as many times as you like." } },
+        { "@type": "Question", "name": "What is the difference between 5.1 and 7.1?", "acceptedAnswer": { "@type": "Answer", "text": "5.1 has six channels: left, center, right, subwoofer, left surround, and right surround. 7.1 adds two more: left back and right back, for sound that comes from directly behind you." } },
+        { "@type": "Question", "name": "Which channels does the 5.1 test cover?", "acceptedAnswer": { "@type": "Answer", "text": "The 5.1 test covers six channels: Left, Center, Right, Sub, Left Surround, and Right Surround. Tap any button to play a test sound for that channel." } },
+        { "@type": "Question", "name": "Which channels does the 7.1 test add?", "acceptedAnswer": { "@type": "Answer", "text": "The 7.1 test adds two back channels: Left Back and Right Back. They sit behind you, so the sound should feel like it comes from directly behind your head." } },
+        { "@type": "Question", "name": "Do I need a real surround speaker system to use this?", "acceptedAnswer": { "@type": "Answer", "text": "No. The test plays each channel sound through your browser, placed around you in 3D sound. A browser can only send stereo sound, so it does not switch on one physical speaker in a home theater. It checks the sound and the direction, not each box on its own." } },
+        { "@type": "Question", "name": "Why should I wear headphones for this test?", "acceptedAnswer": { "@type": "Answer", "text": "The test places each channel sound in 3D space around your head, and that effect only works with headphones or earbuds. On a phone speaker you will hear the sound, but you will not hear which way it comes from." } },
+        { "@type": "Question", "name": "What is the difference between the tone and the vocal cue?", "acceptedAnswer": { "@type": "Answer", "text": "The tone is a pure 440 Hz sound, good for checking clarity and balance on each channel. The vocal cue speaks the channel name, such as Left Surround, with your device built in voice, so there is no doubt which channel is playing. The subwoofer uses a low 60 Hz tone in both modes." } },
+        { "@type": "Question", "name": "How long does one channel test take?", "acceptedAnswer": { "@type": "Answer", "text": "About two seconds for one channel. Test All Channels plays each channel in turn, with a short pause between them, and takes about 15 seconds for 5.1 and about 20 seconds for 7.1." } },
+        { "@type": "Question", "name": "What if one channel is silent?", "acceptedAnswer": { "@type": "Answer", "text": "First check the volume and the balance setting, then test the same channel again. If one channel stays silent while the others play fine, the problem is usually a loose wire, a wrong setting, or a dead speaker on that channel." } },
+        { "@type": "Question", "name": "Does this work on a phone?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works in the browser on iPhone, Android, Windows, and Mac. For the direction test, plug in earbuds or headphones, because a phone speaker cannot show you where a sound comes from." } },
+        { "@type": "Question", "name": "Can this test fix my speakers?", "acceptedAnswer": { "@type": "Answer", "text": "No. This page only tests your speakers, it does not clean or repair them. If a channel sounds muffled or quiet, clean the speaker grille first, then test again." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="logo" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>Fix My Speaker</a>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="/">Home</a></li>
+      <li><a href="/deep-clean/">Deep Clean</a></li>
+      <li><a href="/vibration/">Vibration</a></li>
+      <li><a href="/#how-it-works">How It Works</a></li>
+      <li><a href="/all-tools/">Tools</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <h1>Surround Sound Test</h1>
+  <p>Setting up a 5.1 or 7.1 system and not sure every speaker works? Test each channel on its own, right here in your browser. Pick your system, tap a channel, and hear if the sound comes from the right place. It is free, with no app and no sign up, and it works best with headphones on.</p>
+</section>
+
+<section class="content-section" style="padding-top: 40px;">
+  <div class="container" style="max-width: 720px;">
+    <div class="tool-card" id="surroundTestCard" style="margin-top: 0;">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>Surround Sound Test Tool</h2>
+      <p class="tool-subtext">Pick your system and a sound, then tap any channel to hear it in its place. Wear headphones to hear the direction.</p>
+      <div class="mode-row">
+        <button type="button" class="mode-btn active" id="sys51Btn" data-system="5.1">5.1 Speaker System</button>
+        <button type="button" class="mode-btn" id="sys71Btn" data-system="7.1">7.1 Speaker System</button>
+      </div>
+      <div class="mode-row">
+        <button type="button" class="mode-btn active" id="surrToneBtn" data-sound="tone">Simple Tone (440 Hz)</button>
+        <button type="button" class="mode-btn" id="surrVocalBtn" data-sound="vocal">Vocal Cue</button>
+      </div>
+      <div class="speaker-row" style="flex-wrap: wrap;">
+        <button type="button" class="speaker-btn channel-btn" data-channel="left">Left</button>
+        <button type="button" class="speaker-btn channel-btn" data-channel="center">Center</button>
+        <button type="button" class="speaker-btn channel-btn" data-channel="right">Right</button>
+        <button type="button" class="speaker-btn channel-btn" data-channel="sub">Sub</button>
+        <button type="button" class="speaker-btn channel-btn" data-channel="left-surround">Left Surround</button>
+        <button type="button" class="speaker-btn channel-btn" data-channel="right-surround">Right Surround</button>
+        <button type="button" class="speaker-btn channel-btn back-btn" data-channel="left-back" disabled>Left Back</button>
+        <button type="button" class="speaker-btn channel-btn back-btn" data-channel="right-back" disabled>Right Back</button>
+      </div>
+      <p id="surrStatusText" style="text-align: center; font-weight: 600; margin-top: 16px;">Ready to test</p>
+      <div class="tool-controls">
+        <button type="button" class="btn btn-primary" id="testAllBtn">Test All Channels</button>
+        <button type="button" class="btn btn-secondary" id="surrLoopBtn">Loop: Off</button>
+        <button type="button" class="btn btn-secondary" id="surrStopBtn" disabled>Stop</button>
+      </div>
+      <div class="warning-box"><p>Put on headphones or earbuds before you start. A phone speaker plays the sound, but it cannot show you where the sound comes from. The Back buttons only work in 7.1 mode.</p></div>
+    </div>
+    <p style="text-align: center; margin-top: 16px;">Testing a phone speaker instead? Try the <a href="/deep-clean/">Deep Dust Clean</a>, or see <a href="/all-tools/">all speaker cleaner tools</a>.</p>
+  </div>
+</section>
+
+<section class="page-content">
+  <div class="container">
+    <h2>How to Test Your Surround Speakers</h2>
+    <p>Testing a surround system takes about a minute. Follow these steps in order.</p>
+    <h3>Put On Headphones</h3>
+    <p>Plug in headphones or earbuds first. The test places each channel sound in 3D space around your head, and that effect only works when the sound goes straight into your ears. A phone speaker plays every channel from the same spot, so it cannot show direction.</p>
+    <h3>Pick 5.1 or 7.1</h3>
+    <p>Pick the system you own. 5.1 has six channels, and 7.1 has eight. If you pick 5.1, the two Back buttons stay off, because a 5.1 system has no back speakers.</p>
+    <h3>Pick a Sound: Tone or Voice</h3>
+    <p>Start with Simple Tone. It plays a pure 440 Hz tone that is easy to hear and easy to compare between channels. Pick Vocal Cue if you want the device to say the channel name, such as Left Surround, so there is no doubt which channel is playing.</p>
+    <h3>Tap One Channel at a Time</h3>
+    <p>Tap Left first and listen for where the sound sits. Then tap Center, Right, Sub, and the rest, one by one. Each channel should sound like it comes from its own place: front left, front center, front right, low and all around for the sub, and behind you for the surrounds.</p>
+    <h3>Run Test All Channels</h3>
+    <p>When you have heard each channel once, tap Test All Channels. It plays every channel in turn, with a short pause between them, so you can hear the full circle of sound without tapping each time.</p>
+
+    <h2>5.1 or 7.1: Pick Your System</h2>
+    <p>The two systems differ only in the back of the room.</p>
+    <h3>5.1: Six Channels</h3>
+    <p>5.1 has three speakers in front of you (left, center, right), two surround speakers at your sides or behind you (left surround, right surround), and one subwoofer for low bass. It is the most common home theater setup, and it is enough for films and games to feel wide and deep.</p>
+    <h3>7.1: Eight Channels</h3>
+    <p>7.1 adds two back speakers (left back, right back) that sit directly behind you. They fill the gap behind your head, so sound can travel all the way around you, from the front, past your ears, to the back wall. Pick 7.1 only if your system really has those two extra speakers.</p>
+    <p>If you are not sure which system you own, count the speakers in the room, not counting the subwoofer. Five speakers means 5.1, seven means 7.1.</p>
+
+    <h2>What Each Channel Should Sound Like</h2>
+    <p>Each channel has its own place and its own job. Here is what to listen for.</p>
+    <h3>Left, Center, and Right</h3>
+    <p>Left should sound like it comes from the front left corner, Center from straight ahead, and Right from the front right corner. The center channel carries most voices in a film, so it should sound clear and close, while left and right carry music and effects.</p>
+    <h3>Subwoofer</h3>
+    <p>The sub plays a low 60 Hz tone that you feel as much as hear. It has no direction, because low bass fills the whole room. If the sub sounds thin or silent, check its power and its volume knob before anything else.</p>
+    <h3>Left Surround and Right Surround</h3>
+    <p>Left Surround should sound like it comes from your left side, slightly behind you, and Right Surround from your right side, slightly behind you. These two carry the sounds that pass by you in a film, like a car driving past or rain falling around you.</p>
+    <h3>Left Back and Right Back (7.1 Only)</h3>
+    <p>Left Back and Right Back should sound like they come from directly behind your head. They are the last two channels in the circle, and they make the sound feel complete, with no gap at your back.</p>
+
+    <h2>Tone or Voice: Pick Your Test Sound</h2>
+    <p>The tool gives you two sounds, because each one is good for a different check.</p>
+    <h3>Simple Tone (440 Hz)</h3>
+    <p>The tone is a pure 440 Hz sine wave, the same note orchestras tune to. It has no words and no beat, so nothing hides a buzz or a rattle. It is the best choice when you want to check clarity and balance, or when you think a channel crackles. The subwoofer plays a low 60 Hz tone instead, because a 440 Hz tone is too high for a sub.</p>
+    <h3>Vocal Cue</h3>
+    <p>The vocal cue speaks the channel name with your device built in voice, such as Center or Right Surround. It is the best choice when you are not sure which channel is which, or when you test with your eyes closed and want the tool to tell you what you should hear.</p>
+
+    <h2>Test All Channels in One Go</h2>
+    <p>Test All Channels plays every channel in turn, starting at Left and going round the room, with a short pause between each one. A 5.1 test takes about 15 seconds, and a 7.1 test takes about 20 seconds. Close your eyes and listen to the sound travel around you. If the circle feels complete, with no gap and no jump, your system is set up right.</p>
+    <p>Loop works with a single channel. Turn Loop on, tap one channel, and that channel repeats until you tap Stop. It helps when a fault comes and goes, because you can listen for a full minute instead of two seconds.</p>
+    <p>Tap Stop any time to end the test. The sound stops at once, and the tool is ready for the next test.</p>
+
+    <h2>What Are Surround Sound Speakers?</h2>
+    <p>Surround sound speakers place several speakers around the listener, so sound can come from every direction, not just from the front. A film scene feels real when a door slams behind you, rain falls all around you, and a voice speaks from straight ahead, all at the same time.</p>
+    <p>This is different from stereo sound, which uses only two channels, left and right. Stereo can feel wide, but it cannot put a sound behind you. Surround adds the back of the room, so the sound wraps around you like a circle.</p>
+    <p>The numbers tell you how many channels a system has. In 5.1, the 5 means five full speakers and the 1 means one subwoofer for bass. In 7.1, the 7 means seven full speakers and the 1 means one subwoofer.</p>
+
+    <h2>Why Test Each Channel on Its Own?</h2>
+    <p>Testing one channel at a time helps you in five clear ways.</p>
+    <ul>
+      <li><strong>Find a dead channel fast:</strong> if one channel is silent, the test shows it in seconds, before you waste time on settings that are fine.</li>
+      <li><strong>Check speaker placement:</strong> the test shows if each speaker sits in the right place, because the sound should come from where the speaker stands.</li>
+      <li><strong>Catch a loose wire:</strong> a channel that cuts in and out usually has a loose wire or a dirty plug, and the test makes it easy to find which one.</li>
+      <li><strong>Balance the system:</strong> all channels should sound about the same in loudness. If one is much louder or quieter, its level needs a fix.</li>
+      <li><strong>Check after a move:</strong> after you move a speaker or change a wire, the test shows in a minute if everything still works.</li>
+    </ul>
+
+    <h2>A Channel Is Silent? What to Check First</h2>
+    <p>If the test shows one channel silent, work through these checks in order, from the easiest to the hardest.</p>
+    <h3>Check the Volume and Balance</h3>
+    <p>Turn the volume up to a normal level and check the balance setting on your device. If the balance sits to one side, some channels go quiet. Put it in the middle and test again.</p>
+    <h3>Check the Wire for That Channel</h3>
+    <p>Pull the wire for the silent channel out and push it back in firmly at both ends, at the speaker and at the receiver. A loose wire is the most common cause of a dead channel, and it takes seconds to fix.</p>
+    <h3>Swap Two Speakers</h3>
+    <p>Swap the silent speaker with one that works. If the fault moves with the speaker, the speaker is broken. If the fault stays in the same place, the wire or the receiver channel is the problem.</p>
+    <h3>Test with Headphones</h3>
+    <p>Plug in headphones and run the test again. If every channel sounds fine in headphones, the fault sits in the speakers or their wires, not in the device. If a channel is also silent in headphones, check the audio settings or restart the device.</p>
+    <p>If a channel stays silent after all four checks, the speaker or the receiver may need a repair. Tell the repair shop which channel failed, so they can check the right one first. Our guide on <a href="/blog/how-to-test-if-your-phone-speaker-is-damaged/">how to test if your phone speaker is damaged</a> shows more checks you can do at home.</p>
+
+    <h2>Inside the Tool</h2>
+    <p>These are the parts of the tool that make it useful, in one place.</p>
+    <ul>
+      <li><strong>Works in your browser:</strong> open the page and tap a button. No download, no install, no account.</li>
+      <li><strong>Free, with no play limits:</strong> test as many times as you like. There is no counter and no locked part.</li>
+      <li><strong>5.1 and 7.1 systems:</strong> six channels for 5.1, eight for 7.1, with the Back buttons off in 5.1 mode.</li>
+      <li><strong>3D placed sound:</strong> each channel plays from its place around you, so you can hear the direction with headphones on.</li>
+      <li><strong>Pure 440 Hz tone:</strong> a clean sine tone that makes buzz, rattle, and imbalance easy to hear. The sub uses a low 60 Hz tone.</li>
+      <li><strong>Vocal cue:</strong> the device speaks the channel name, so you always know which channel should be playing.</li>
+      <li><strong>Test All Channels and Loop:</strong> hear the full circle in one go, or repeat one channel until you are sure.</li>
+    </ul>
+
+    <h3>Frequently Asked Questions (FAQs)</h3>
+    <div class="faq-list">
+      <div class="faq-item"><button type="button" class="faq-question">Is the surround sound test free?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><p>Yes. The test is free, with no play limits and no sign up. Pick 5.1 or 7.1, pick a sound, and tap any channel as many times as you like.</p></div></div>
+      <div class="faq-item"><button type="button" class="faq-question">What is the difference between 5.1 and 7.1?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><p>5.1 has six channels: left, center, right, subwoofer, left surround, and right surround. 7.1 adds two more: left back and right back, for sound that comes from directly behind you.</p></div></div>
+      <div class="faq-item"><button type="button" class="faq-question">Which channels does the 5.1 test cover?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><p>The 5.1 test covers six channels: Left, Center, Right, Sub, Left Surround, and Right Surround. Tap any button to play a test sound for that channel.</p></div></div>
+      <div class="faq-item"><button type="button" class="faq-question">Which channels does the 7.1 test add?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><p>The 7.1 test adds two back channels: Left Back and Right Back. They sit behind you, so the sound should feel like it comes from directly behind your head.</p></div></div>
+      <div class="faq-item"><button type="button" class="faq-question">Do I need a real surround speaker system to use this?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><p>No. The test plays each channel sound through your browser, placed around you in 3D sound. A browser can only send stereo sound, so it does not switch on one physical speaker in a home theater. It checks the sound and the direction, not each box on its own.</p></div></div>
+      <div class="faq-item"><button type="button" class="faq-question">Why should I wear headphones for this test?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><p>The test places each channel sound in 3D space around your head, and that effect only works with headphones or earbuds. On a phone speaker you will hear the sound, but you will not hear which way it comes from.</p></div></div>
+      <div class="faq-item"><button type="button" class="faq-question">What is the difference between the tone and the vocal cue?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><p>The tone is a pure 440 Hz sound, good for checking clarity and balance on each channel. The vocal cue speaks the channel name, such as Left Surround, with your device built in voice, so there is no doubt which channel is playing. The subwoofer uses a low 60 Hz tone in both modes.</p></div></div>
+      <div class="faq-item"><button type="button" class="faq-question">How long does one channel test take?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><p>About two seconds for one channel. Test All Channels plays each channel in turn, with a short pause between them, and takes about 15 seconds for 5.1 and about 20 seconds for 7.1.</p></div></div>
+      <div class="faq-item"><button type="button" class="faq-question">What if one channel is silent?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><p>First check the volume and the balance setting, then test the same channel again. If one channel stays silent while the others play fine, the problem is usually a loose wire, a wrong setting, or a dead speaker on that channel.</p></div></div>
+      <div class="faq-item"><button type="button" class="faq-question">Does this work on a phone?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><p>Yes. It works in the browser on iPhone, Android, Windows, and Mac. For the direction test, plug in earbuds or headphones, because a phone speaker cannot show you where a sound comes from.</p></div></div>
+      <div class="faq-item"><button type="button" class="faq-question">Can this test fix my speakers?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><p>No. This page only tests your speakers, it does not clean or repair them. If a channel sounds muffled or quiet, clean the speaker grille first, then test again.</p></div></div>
+    </div>
+    <p style="margin-top: 24px;">Testing a phone? Open the <a href="/iphone-speaker-cleaner/">iPhone Speaker Cleaner</a>, or see <a href="/all-tools/">all speaker cleaner tools</a>.</p>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <h2>Speakers Tested? Clean Your Phone Speaker Next</h2>
+    <p>If a phone speaker sounds muffled or quiet, dust in the grille is the most likely cause. Run the dust clean next and test again.</p>
+    <div class="cta-buttons">
+      <a class="btn btn-white" href="/deep-clean/">Run Deep Dust Clean</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>Fix My Speaker</h3>
+      <p>The free fix my speaker tool that uses sound waves to eject water and clear dust from speakers daily.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/terms-of-service/">Terms of Service</a></li>
+        <li><a href="/disclaimer/">Disclaimer</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/all-tools/">Tools</a></li>
+        <li><a href="/#how-it-works">How It Works</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About Us</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/deep-clean/">Deep Dust Clean</a></li>
+        <li><a href="/vibration/">Vibration Mode</a></li>
+        <li><a href="/iphone-speaker-cleaner/">iPhone Speaker Cleaner</a></li>
+        <li><a href="/samsung-speaker-cleaner/">Samsung Speaker Cleaner</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2026 Fix My Speaker. All rights reserved.</p></div>
+</footer>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <div class="modal-title" id="modalTitle"></div>
+    <div class="modal-message" id="modalMessage"></div>
+    <div class="modal-actions">
+      <a class="btn btn-primary" id="modalPrimary" href="/deep-clean/"></a>
+      <button type="button" class="btn btn-secondary" id="modalSecondary"></button>
+    </div>
+  </div>
+</div>
+
+<script src="../script.js"></script>
+<script src="surround-test.js"></script>
+</body>
+</html>
