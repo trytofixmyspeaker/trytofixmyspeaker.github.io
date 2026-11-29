@@ -211,6 +211,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://trytofixmyspeaker.github.io/apple-speaker-cleaner/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trytofixmyspeaker.github.io/oppo-speaker-cleaner/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trytofixmyspeaker.github.io/macbook-speaker-cleaner/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trytofixmyspeaker.github.io/iphone-11-speaker-cleaner/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trytofixmyspeaker.github.io/iphone-12-speaker-cleaner/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://trytofixmyspeaker.github.io/iphone-13-speaker-cleaner/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://trytofixmyspeaker.github.io/blog/how-to-clean-portable-speaker/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
